@@ -1,0 +1,114 @@
+/* --------------------------------------------------------------------------- */
+/* --------------------------------------------------------------------------- */
+:root {
+  --bg-color: #339eb1;
+  --size-display-color: #f0f0f0;
+  --text-color: #deb887;
+  --red: #f00;
+  --green: #00ff00;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --------------------------------------------------------------------------- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, cursive, sans-serif, serif;
+
+  width: 100vw;
+  height: 100vh;
+}
+#main {
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-color);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+/* --------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------- */
+p {
+  font-size: 2em;
+}
+#text {
+  color: var(--text-color);
+  z-index: 1;
+  transition: font-size 75ms ease;
+}
+#size-display {
+  color: var(--size-display-color);
+  position: absolute;
+  top: 1em;
+  z-index: 2;
+}
+#limit {
+  color: var(--red);
+  position: absolute;
+  top: 4em;
+  font-size: 1.25em;
+  display: none;
+  z-index: 2;
+}
+/* --------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------- */
+#size-changer-buttons-container {
+  position: absolute;
+  bottom: 2em;
+
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  z-index: 3;
+}
+#increase-btn,
+#decrease-btn {
+  outline: none;
+  border: none;
+  cursor: pointer;
+
+  width: 6em;
+  height: 1.25em;
+
+  font-size: 1.5em;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  border-radius: 4px;
+  padding-left: 0.2em;
+
+  transition: 175ms ease;
+}
+
+#increase-btn {
+  color: var(--green);
+  background-color: rgb(0, 0, 0);
+}
+#decrease-btn {
+  color: red;
+  background-color: rgb(0, 0, 0);
+}
+
+#increase-btn:hover,
+#decrease-btn:hover {
+  background-color: #fff;
+}
+
+img {
+  width: 1em;
+}
+/* --------------------------------------------------------------------------- */
+/* --------------------------------------------------------------------------- */
